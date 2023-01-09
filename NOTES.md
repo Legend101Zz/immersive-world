@@ -9,3 +9,6 @@ Working notes for immersive-world.
 ### 2022-12-13
 - Validate the date formatting so the old behaviour stays reachable behind the same flag.
 - Extend the request handler so the ordering holds across runs.
+
+### 2023-01-09
+- Rewrite the config loader so a failure names the thing that actually failed.
