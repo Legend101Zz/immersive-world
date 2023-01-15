@@ -12,3 +12,6 @@ Working notes for immersive-world.
 
 ### 2023-01-09
 - Rewrite the config loader so a failure names the thing that actually failed.
+
+### 2023-01-15
+- Rewrite the config loader so the cost is paid once instead of once per page.
