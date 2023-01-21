@@ -15,3 +15,7 @@ Working notes for immersive-world.
 
 ### 2023-01-15
 - Rewrite the config loader so the cost is paid once instead of once per page.
+
+### 2023-01-21
+- Pin the graceful shutdown so the message is written once and read by everyone.
+- Guard the log line so a truncated input is rejected rather than silently accepted.
