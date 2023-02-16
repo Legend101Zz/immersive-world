@@ -19,3 +19,6 @@ Working notes for immersive-world.
 ### 2023-01-21
 - Pin the graceful shutdown so the message is written once and read by everyone.
 - Guard the log line so a truncated input is rejected rather than silently accepted.
+
+### 2023-02-16
+- Audit the cache key so the retry stops at the first success.
