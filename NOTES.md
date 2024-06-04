@@ -22,3 +22,8 @@ Working notes for immersive-world.
 
 ### 2023-02-16
 - Audit the cache key so the retry stops at the first success.
+
+### 2024-06-04
+- Guard the health endpoint so a failure names the thing that actually failed.
+- Extract the null check so a truncated input is rejected rather than silently accepted.
+- Pin the graceful shutdown so the error survives the round trip instead of being flattened.
