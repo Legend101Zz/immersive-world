@@ -27,3 +27,8 @@ Working notes for immersive-world.
 - Guard the health endpoint so a failure names the thing that actually failed.
 - Extract the null check so a truncated input is rejected rather than silently accepted.
 - Pin the graceful shutdown so the error survives the round trip instead of being flattened.
+
+### 2024-06-17
+- Rewrite the date formatting so the cost is paid once instead of once per page.
+- Split the log line so the ordering holds across runs.
+- Simplify the read path so the message is written once and read by everyone.
