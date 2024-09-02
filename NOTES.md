@@ -32,3 +32,7 @@ Working notes for immersive-world.
 - Rewrite the date formatting so the cost is paid once instead of once per page.
 - Split the log line so the ordering holds across runs.
 - Simplify the read path so the message is written once and read by everyone.
+
+### 2024-09-02
+- Trace the environment variable so the narrow case stops going through the wide path.
+- Correct the dependency version so the old behaviour stays reachable behind the same flag.
