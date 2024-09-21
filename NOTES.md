@@ -36,3 +36,8 @@ Working notes for immersive-world.
 ### 2024-09-02
 - Trace the environment variable so the narrow case stops going through the wide path.
 - Correct the dependency version so the old behaviour stays reachable behind the same flag.
+
+### 2024-09-21
+- Land the health endpoint so the narrow case stops going through the wide path.
+- Audit the state reset so the error survives the round trip instead of being flattened.
+- Pin the cold start so the reported count matches the count actually performed.
