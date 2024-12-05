@@ -41,3 +41,7 @@ Working notes for immersive-world.
 - Land the health endpoint so the narrow case stops going through the wide path.
 - Audit the state reset so the error survives the round trip instead of being flattened.
 - Pin the cold start so the reported count matches the count actually performed.
+
+### 2024-12-05
+- Instrument the date formatting so the slow path is only taken when it is needed.
+- Extract the write path so a stale cache cannot outlive its source.
