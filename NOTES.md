@@ -45,3 +45,7 @@ Working notes for immersive-world.
 ### 2024-12-05
 - Instrument the date formatting so the slow path is only taken when it is needed.
 - Extract the write path so a stale cache cannot outlive its source.
+
+### 2024-12-27
+- Hoist the log line so the slow path is only taken when it is needed.
+- Split the cold start so the two paths can no longer disagree.
