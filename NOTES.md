@@ -49,3 +49,8 @@ Working notes for immersive-world.
 ### 2024-12-27
 - Hoist the log line so the slow path is only taken when it is needed.
 - Split the cold start so the two paths can no longer disagree.
+
+### 2025-05-04
+- Document the health endpoint so the ordering holds across runs.
+- Rework the timing guard so the reported count matches the count actually performed.
+- Pin the cold start so the ordering holds across runs.
