@@ -54,3 +54,7 @@ Working notes for immersive-world.
 - Document the health endpoint so the ordering holds across runs.
 - Rework the timing guard so the reported count matches the count actually performed.
 - Pin the cold start so the ordering holds across runs.
+
+### 2025-05-19
+- Harden the config loader so the error survives the round trip instead of being flattened.
+- Tighten the timing guard so a truncated input is rejected rather than silently accepted.
