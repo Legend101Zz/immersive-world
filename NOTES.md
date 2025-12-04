@@ -58,3 +58,8 @@ Working notes for immersive-world.
 ### 2025-05-19
 - Harden the config loader so the error survives the round trip instead of being flattened.
 - Tighten the timing guard so a truncated input is rejected rather than silently accepted.
+
+### 2025-12-04
+- Unify the input validation so a failure names the thing that actually failed.
+- Guard the file watcher so a stale cache cannot outlive its source.
+- Rework the lint rule so the slow path is only taken when it is needed.
